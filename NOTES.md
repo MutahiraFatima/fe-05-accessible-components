@@ -66,5 +66,17 @@ Building the components manually helped me understand that accessibility is not 
 
 
 
-Using shadcn/ui afterwards showed me how a reusable component library can handle many of these details while still keeping the component source available for review.
+Using shadcn/ui afterwards showed me how a reusable component library can handle many of these details while still keeping the component source available for review.## PR Verification
+
+
+
+\- Project builds successfully with `npm run build`
+
+\- Accessible Disclosure component implemented
+
+\- Accessible Tabs component implemented
+
+\- Accessible Modal component implemented
+
+\- shadcn/ui Dialog and Tabs components configured
 
